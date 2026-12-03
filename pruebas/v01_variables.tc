@@ -1,0 +1,4 @@
+let tarifa = 15;
+let horas = 3;
+let total = tarifa * horas;
+mostrar(total);

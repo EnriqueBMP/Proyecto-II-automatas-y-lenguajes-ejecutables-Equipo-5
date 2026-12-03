@@ -1,0 +1,5 @@
+mostrar(8 - 3 - 1);
+mostrar(20 - 5 - 5 - 5);
+let a = 1;
+mostrar(a - 5 - 5);
+mostrar(100 - (10 - 1));

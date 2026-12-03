@@ -1,0 +1,9 @@
+let tarifa_hora = 15;
+let horas = 3;
+let descuento = 10;
+let total = tarifa_hora * horas - descuento;
+mostrar(total);
+validar afd "TTPPS";
+validar afn "TPTPS";
+validar afd "TPTPS";
+mostrar(total * 2 - (horas - 1) * tarifa_hora);

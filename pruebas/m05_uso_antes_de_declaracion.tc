@@ -1,0 +1,2 @@
+let total = tarifa * 2;
+let tarifa = 15;

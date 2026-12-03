@@ -1,0 +1,8 @@
+let base = 2 + 3 * 4;
+let ajuste = (base - 4) * 2;
+mostrar(base);
+mostrar(ajuste);
+validar afd "TPS";
+validar afn "TPPS";
+let x = ajuste - base * 2;
+mostrar(x);

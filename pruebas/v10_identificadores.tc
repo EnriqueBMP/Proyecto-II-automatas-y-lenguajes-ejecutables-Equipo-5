@@ -1,0 +1,8 @@
+let letx = 007;
+let Let = letx + 1;
+let a_1 = Let * 2;
+mostrar(a_1);
+mostrar(letx);
+let print = 3;
+let afd1 = 1;
+mostrar(print * a_1 + afd1);

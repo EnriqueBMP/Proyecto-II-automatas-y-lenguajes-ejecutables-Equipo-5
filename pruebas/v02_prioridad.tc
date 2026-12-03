@@ -1,0 +1,4 @@
+mostrar(2 + 3 * 4);
+mostrar(2 * 3 + 4);
+mostrar(10 - 2 * 3);
+mostrar(2 * 3 * 4 - 5);

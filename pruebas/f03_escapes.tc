@@ -1,0 +1,6 @@
+validar afd "T\"PS";
+validar afn "P\\S";
+validar afn "P\tS";
+validar afd "TPS\n";
+validar afn "PSñ";
+mostrar(1);

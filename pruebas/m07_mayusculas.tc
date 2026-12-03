@@ -1,0 +1,3 @@
+let Tarifa = 15;
+mostrar(Tarifa * 2);
+mostrar(tarifa);
