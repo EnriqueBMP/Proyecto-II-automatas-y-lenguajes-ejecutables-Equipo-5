@@ -1,4 +1,4 @@
-# Proyecto II — Mini-compilador TC (Equipo XX)
+# Proyecto II — Mini-compilador TC (Equipo 5)
 
 Compilador de un lenguaje pequeño (variables enteras, `mostrar` y `validar`) que genera un
 programa Python. Conserva los autómatas del Proyecto I (estacionamiento, Σ = {T, P, S}).
